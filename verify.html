@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verify Language - Orotrans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&family=Fraunces:wght@650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="wrap">
+      <a href="index.html" class="brand">
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+          <rect x="2" y="2" width="30" height="30" rx="6" fill="#0E5C45"/>
+          <path d="M17 8v18M11 14h12" stroke="#FBF9F4" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">Oro<span>trans</span></span>
+      </a>
+      <div class="navlinks">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#process">How It Works</a>
+        <a href="index.html#about">About</a>
+        <a href="verify.html" class="cta">Verify Language</a>
+      </div>
+      <button class="navtoggle" id="navtoggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Verify Section -->
+  <section class="verify-shell">
+    <div class="wrap" style="width: 100%; max-width: 100%;">
+      <div class="verify-card">
+        <div class="mark">
+          <svg width="54" height="54" viewBox="0 0 54 54" fill="none">
+            <circle cx="27" cy="27" r="26" fill="#DCEEE4" stroke="#1F8A63" stroke-width="2"/>
+            <path d="M20 27l4 4 10-10" stroke="#1F8A63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="eyebrow">Language Authentication</span>
+        <h2>Verify Language</h2>
+        <p class="sub">Enter text to verify its language authenticity and receive a blockchain-backed certificate.</p>
+        
+        <form id="search-form">
+          <div class="search-row">
+            <input 
+              type="text" 
+              id="search-input" 
+              placeholder="Paste your multilingual text here..."
+              required
+            />
+            <button type="submit">Verify</button>
+          </div>
+          <p class="hint">Minimum 11 characters required. Try: "The quick brown fox jumps over the lazy dog"</p>
+        </form>
+
+        <div id="result" class="result"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <svg width="28" height="28" viewBox="0 0 34 34" fill="none">
+            <rect x="2" y="2" width="30" height="30" rx="6" fill="#0E5C45"/>
+            <path d="M17 8v18M11 14h12" stroke="#FBF9F4" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span style="font-family: 'Fraunces', serif; font-weight: 650;">Orotrans</span>
+        </div>
+        <div class="foot-cols">
+          <div class="foot-col">
+            <h4>Product</h4>
+            <a href="index.html#services">Features</a>
+            <a href="index.html#process">How It Works</a>
+            <a href="verify.html">Verify</a>
+            <a href="#">Pricing</a>
+          </div>
+          <div class="foot-col">
+            <h4>Company</h4>
+            <a href="index.html#about">About Us</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact</a>
+          </div>
+          <div class="foot-col">
+            <h4>Legal</h4>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <p>&copy; 2024 Orotrans. All rights reserved.</p>
+        <div style="display: flex; gap: 20px;">
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
